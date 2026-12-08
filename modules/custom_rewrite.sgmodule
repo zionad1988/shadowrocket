@@ -4,7 +4,7 @@
 
 [Script]
 # 仅精确匹配学籍详情接口，避免误伤照片接口
-学籍信息修改 = type=http-response,pattern=^https://my\.chsi\.com\.cn/archive/wap/gdjy/xj/detail\.action,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/rijianyunxi/shadowrocket/refs/heads/main/scripts/replace_body.js
+学籍信息修改 = type=http-response,pattern=^https://my\.chsi\.com\.cn/archive/wap/gdjy/xj/detail\.action,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/zionad1988/shadowrocket/refs/heads/main/scripts/replace_body.js
 
 [MITM]
 hostname = %APPEND% *.chsi.com.cn
